@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancía Digital⛏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Alcancía⛏</h1>
+
+    <div class="contenedor">
+
+        <!-- Caja izquierda -->
+        <div class="bloque">
+            <h2>Agregar dinero💎</h2>
+            <select id="cantidadSelect">
+                <option value="1">$1</option>
+                <option value="2">$2</option>
+                <option value="5">$5</option>
+                <option value="10">$10</option>
+                <option value="20">$20</option>
+                <option value="50">$50</option>
+                <option value="100">$100</option>
+                <option value="200">$200</option>
+                <option value="500">$500</option>
+            </select>
+            <button id="btnGuardar">Guardar</button>
+
+            <h2>Retirar dinero💸</h2>
+            <input type="number" id="retiroInput" placeholder="Cantidad a retirar">
+            <button id="btnRetirar">Retirar</button>
+
+            <h2>Saldo actual💲 <span id="saldo">0</span></h2>
+        </div>
+
+        <!-- Caja derecha -->
+        <div class="movimientos">
+            <h2>Movimientos🐉</h2>
+            <ul id="listaMovimientos"></ul>
+        </div>
+
+    </div>
+
+    <!-- Imagen abajo -->
+    <div id="imagenArea">
+        <img src="14da9b4ff47d07a60fd116df41ef87ca.jpg" alt="Imagen">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
